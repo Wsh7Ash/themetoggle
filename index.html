@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ThemeToggle - Theme Switcher</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ThemeToggle</h1>
+      <p>Global theme state with CSS variables</p>
+    </header>
+    
+    <div class="theme-controls">
+      <h2>Select Theme</h2>
+      <div class="theme-buttons">
+        <button class="theme-btn active" data-theme="light">
+          <span class="icon">☀️</span>
+          <span>Light</span>
+        </button>
+        <button class="theme-btn" data-theme="dark">
+          <span class="icon">🌙</span>
+          <span>Dark</span>
+        </button>
+        <button class="theme-btn" data-theme="ocean">
+          <span class="icon">🌊</span>
+          <span>Ocean</span>
+        </button>
+        <button class="theme-btn" data-theme="forest">
+          <span class="icon">🌲</span>
+          <span>Forest</span>
+        </button>
+      </div>
+    </div>
+    
+    <main class="preview">
+      <h2>UI Preview</h2>
+      
+      <div class="card">
+        <h3>Card Component</h3>
+        <p>This card adapts to the current theme using CSS variables.</p>
+        <button class="btn-primary">Primary Button</button>
+        <button class="btn-secondary">Secondary Button</button>
+      </div>
+      
+      <div class="form-preview">
+        <h3>Form Elements</h3>
+        <input type="text" placeholder="Input field">
+        <select>
+          <option>Select option</option>
+          <option>Option 1</option>
+          <option>Option 2</option>
+        </select>
+        <label class="checkbox">
+          <input type="checkbox"> Checkbox
+        </label>
+      </div>
+      
+      <div class="typography">
+        <h3>Typography</h3>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <p>Regular paragraph text with <a href="#">a link</a> inside.</p>
+      </div>
+    </main>
+    
+    <footer>
+      <p>Theme preference is saved to localStorage</p>
+    </footer>
+  </div>
+  
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
